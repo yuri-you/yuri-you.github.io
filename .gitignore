@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+._*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python (jemdoc)
+__pycache__/
+*.pyc
+
+# jemdoc / LaTeX temp files from equation rendering
+*.aux
+*.log
+*.dvi
+*.tmp
