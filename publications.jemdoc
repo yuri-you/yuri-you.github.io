@@ -1,0 +1,17 @@
+# jemdoc: menu{MENU}{publications.html}, nofooter
+= Papers
+
+(α-β) denotes alphabetical author order.
+
+. *[https://arxiv.org/abs/2608.13535 Joint Communication-Control Strategy Optimization with Partially Nested Information Structures: The Linear-Quadratic Case]* \n
+  *H. You*, K. Zhang \n
+  /IEEE Conference on Decision and Control (CDC)/, 2026.
+. *[https://arxiv.org/abs/2603.03664 Principled Learning-to-Communicate with Quasi-Classical Information Structures]* \n
+  X. Liu, *H. You*, K. Zhang (α-β) \n
+  /IEEE Conference on Decision and Control (CDC)/, 2025.
+. *[https://arxiv.org/abs/2111.05670 DeCOM: Decomposed Policy for Constrained Cooperative Multi-Agent Reinforcement Learning]* \n
+  Z. Yang, H. Jin, R. Ding, *H. You*, G. Fan, X. Wang, C. Zhou \n
+  /AAAI Conference on Artificial Intelligence (AAAI)/, 2023.
+. *[https://arxiv.org/abs/2202.07301 User-Oriented Robust Reinforcement Learning]* \n
+  *H. You*, B. Yu, H. Jin, Z. Yang, J. Sun \n
+  /AAAI Conference on Artificial Intelligence (AAAI)/, 2023.

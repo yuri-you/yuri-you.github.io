@@ -1,0 +1,20 @@
+# jemdoc: menu{MENU}{index.html}, nofooter
+= Haoyi You
+
+~~~
+{}{img_left}{images/Profile.png}{Photo of Hayi You}{150px}{}{}
+
+Email: yuriiyou \[at\] umd \[dot\] edu \n
+[https://scholar.google.com/citations?user=WFyTZDUAAAAJ Google Scholar] \/ [files/cv.pdf CV]
+~~~
+
+== About Me
+I am a fourth-year Ph.D. student in [https://ece.umd.edu Electrical and Computer Enginnering] at [https://umd.edu University of Maryland, College Park], advised by [https://kzhang66.github.io/ Prof. Kaiqing Zhang]. Before joining University of Maryland, I obtained my Bachelor in Computer Science and Technology from [https://en.sjtu.edu.cn/ Shanghai Jiao Tong University].
+My research lies at the intersection of *reinforcement learning*, *control theory*, and *game theory*,
+with a focus on \[mult
+
+== Education
+- * Ph.D.* in Electrical and Computer Enginnering, University of Maryland, August 2023 - Present
+- * B.S.* in Computer Science and Technology, Shanghai Jiao Tong University, Aug. 2019 -- May 2023 \n
+  Second Major in Mathematics and Applied Mathematics
+
